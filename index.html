@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W3K3MQ8SK4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-W3K3MQ8SK4');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FabricTryOn" />
+  <meta property="og:url" content="https://style3d.github.io/fabric_tryon/" />
+  <meta property="og:title" content="FabricTryOn: Taming Image Editing Models for Garment Re-Texturing" />
+  <meta property="og:description" content="FabricTryOn: Taming Image Editing Models for Garment Re-Texturing." />
+  <meta property="og:image" content="static/images/teaser.jpg" />
+
+  <title>FabricTryon</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
+        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+        crossorigin="anonymous">
+
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js"
+          integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+          crossorigin="anonymous"></script>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js"
+          integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+          crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <link rel="icon" href="./static/favicon.ico">
+
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js?config=default"></script>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+
+          <h1 class="title is-1 publication-title">
+            FabricTryOn: Taming Image Editing Models for Garment Re-Texturing
+          </h1>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="">Jun Ma</a><sup>1,2</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?hl=zh-CN&user=hJSlrFAAAAAJ">Qian He</a><sup>3,2 ✉</sup>,
+            </span>
+            <span class="author-block">
+              <a href="">Gaofeng He</a><sup>2</sup>,
+            </span>
+            <span class="author-block">
+              <a href="">Huang Chen</a><sup>2</sup>,
+            </span>
+            <span class="author-block">
+              <a href="">Chen Liu</a><sup>3,2</sup>,
+            </span>
+            <span class="author-block">
+              <a href="http://www.cad.zju.edu.cn/home/jin/">Xiaogang Jin</a><sup>3</sup>,
+            </span>
+            <span class="author-block">
+              <a href="">Yin Yang</a><sup>4,2</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://wanghmin.github.io/">Huamin Wang</a><sup>2</sup>
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Zhejiang Sci-Tech University,</span>
+            <span class="author-block"><sup>2</sup>Style3D Research,</span>
+            <span class="author-block"><sup>3</sup>State Key Lab of CAD and CG, Zhejiang University</span>
+            <span class="author-block"><sup>4</sup>University of Utah</span>            
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>✉</sup>Corresponding author</span>
+          </div>
+
+          <br />
+
+          <div class="is-size-3 publication-authors">
+            <span class="author-block">SIGGRAPH 2026</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+
+              <span class="link-block">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Paper</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Supplementary</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="ai ai-arxiv"></i></span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fab fa-github"></i></span>
+                  <span>Code</span>
+                </a>
+              </span>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section hero is-light is-small">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+
+        <h2 class="title is-3">Overview</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            Given an image with a specified garment region and a fabric swatch, our method generates visually realistic
+            re-textured garments that preserve garment geometry, illumination, and image layout, while faithfully
+            reproducing fabric texture, pattern density, and woven structure.
+          </p>
+
+          <img id="teaser"
+               src="./static/images/teaser.jpg"
+               alt="Teaser image"
+               style="height:100%;">
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section hero is-small">
+  <div class="container is-max-desktop">
+
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+
+        <h2 class="title is-3">Abstract</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            Trying different fabrics on existing garments is a widely applicable problem in digital fashion and computer
+            graphics. A comprehensive transformation involves both material reflectance and geometric deformation from
+            fabric drape. In this work, we focus on the visual aspects of this challenge and simplify fabric try-on to a
+            re-texturing task that replaces garment materials while preserving the original geometry and illumination.
+          </p>
+
+          <p>
+            Prior approaches perform garment re-texturing via 3D or UV-space reconstruction and rendering, making them
+            sensitive to reconstruction accuracy and rendering fidelity. Recent diffusion-based material transfer methods
+            either lack fine-grained geometric and material control or suffer from domain gaps due to training on
+            synthetic rendered data.
+          </p>
+
+          <p>
+            We propose a fabric try-on framework that leverages the generative priors of modern image editing models.
+            Motivated by the in-context generation capability of Multimodal Diffusion Transformers, we reformulate
+            garment re-texturing as a two-stage process consisting of fabric removal and fabric application via an
+            intermediate material-normalized image.
+          </p>
+
+          <p>
+            We further introduce a real-image data curation pipeline and a context-aware tile augmentation strategy,
+            enabling coherent and photorealistic fabric try-on from a single image. Extensive experiments show that our
+            method achieves high-quality, controllable fabric transfer while preserving garment geometry and illumination,
+            without requiring costly reconstruction or rendering pipelines.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="section hero is-light is-small is-centered" style="align-content: center;">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+
+        <h2 class="title is-3">Method</h2>
+
+        <div class="content has-text-justified is-centered">
+          <p>
+            We propose <b>FabricTryOn</b>, a two-stage garment re-texturing framework that reformulates fabric transfer
+            as material normalization followed by controlled fabric application.
+          </p>
+        </div>
+
+        <img loading="lazy" src="static/images/method.jpg" alt="Method overview">
+
+        <div class="content has-text-justified is-centered">
+          <br />
+          <p>
+            <b>1. Two-stage re-texturing framework:</b>
+            We decompose garment re-texturing into fabric removal and fabric application. The first stage removes the
+            original garment material to produce a material-normalized intermediate image, while the second stage applies
+            the target fabric swatch to synthesize the final re-textured garment. Both stages are independently trained
+            on the same image editing backbone.
+          </p>
+        </div>
+
+        <img loading="lazy" src="static/images/method_data.jpg" class="mt-5" alt="Data curation">
+
+        <div class="content has-text-justified is-centered">
+          <br />
+          <p>
+            <b>2. Real-image data curation:</b>
+            To construct large-scale paired supervision without manual annotation, we develop an automated data curation
+            pipeline consisting of garment identification, fabric removal and extraction, and fabric alignment. This
+            produces high-quality garment–fabric training pairs from real-world fashion images.
+          </p>
+        </div>
+
+        <img loading="lazy" src="static/images/method_tiled.jpg" class="mt-5" alt="Tile augmentation">
+
+        <div class="content has-text-justified is-centered">
+          <br />
+          <p>
+            <b>3. Tile augmentation:</b>
+            To improve robustness to non-tileable fabric inputs, we introduce a context-aware tile augmentation pipeline
+            that converts arbitrary fabric crops into seamless larger tileable textures while preserving local woven
+            structure and pattern consistency.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered"></div>
+
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This website is licensed under a
+            <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">
+              Creative Commons Attribution-ShareAlike 4.0 International License
+            </a>.
+          </p>
+
+          <p>
+            Website source code based on the
+            <a href="https://nerfies.github.io/">Nerfies</a> project page.
+            If you want to reuse their
+            <a href="https://github.com/nerfies/nerfies.github.io">source code</a>,
+            please credit them appropriately.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
