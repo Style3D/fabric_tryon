@@ -22,7 +22,7 @@
 
   <title>FabricTryon</title>
 
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
         integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
@@ -59,15 +59,33 @@
 
 <body>
 
-<section class="hero">
+<nav class="site-nav" aria-label="Primary navigation">
+  <div class="site-nav__inner">
+    <a class="site-nav__brand" href="#top">FabricTryOn<span>.</span></a>
+    <div class="site-nav__links">
+      <a href="#overview">Overview</a>
+      <a href="#abstract">Abstract</a>
+      <a href="#method">Method</a>
+      <a href="#resources">Resources</a>
+      <a href="https://github.com/Style3D/fabric_tryon-impl" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</nav>
+
+<section id="top" class="hero hero--intro">
   <div class="hero-body">
+    <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
     <div class="container is-max-desktop">
       <div class="columns is-centered">
-        <div class="column has-text-centered">
+        <div class="column has-text-centered hero-content">
 
+          <p class="eyebrow">SIGGRAPH 2026 <span>·</span> STYLE3D RESEARCH</p>
           <h1 class="title is-1 publication-title">
-            FabricTryOn: Taming Image Editing Models for Garment Re-Texturing
+            <span class="title-brand">FabricTryOn</span><span class="title-divider">:</span><br class="title-break" /> Taming Image Editing Models for Garment Re-Texturing
           </h1>
+
+          <p class="hero-summary">Try a new fabric on an existing garment, from a single swatch.</p>
 
           <div class="is-size-5 publication-authors">
             <span class="author-block">
@@ -109,7 +127,7 @@
 
           <br />
 
-          <div class="is-size-3 publication-authors">
+          <div class="is-size-3 publication-authors hero-venue">
             <span class="author-block">SIGGRAPH 2026</span>
           </div>
 
@@ -117,28 +135,21 @@
             <div class="publication-links">
 
               <span class="link-block">
-                <a href="" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://dl.acm.org/doi/10.1145/3799902.3811105" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon"><i class="fas fa-file-pdf"></i></span>
                   <span>Paper</span>
                 </a>
               </span>
 
               <span class="link-block">
-                <a href="" class="external-link button is-normal is-rounded is-dark">
+                <a href="./static/FabricTryOn_suppl.pdf" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon"><i class="fas fa-file-pdf"></i></span>
                   <span>Supplementary</span>
                 </a>
               </span>
 
               <span class="link-block">
-                <a href="" class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="ai ai-arxiv"></i></span>
-                  <span>arXiv</span>
-                </a>
-              </span>
-
-              <span class="link-block">
-                <a href="" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://github.com/Style3D/fabric_tryon-impl" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon"><i class="fab fa-github"></i></span>
                   <span>Code</span>
                 </a>
@@ -154,12 +165,35 @@
 </section>
 
 
-<section class="section hero is-light is-small">
+<section class="section hero is-small publication-video-section showcase-section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-full">
+        <div class="section-heading section-heading--center">
+          <span class="section-kicker">01 / FEATURED DEMO</span>
+          <p>See FabricTryOn change the fabric while preserving the garment's structure.</p>
+        </div>
+        <div class="video-frame">
+        <video class="publication-video-player" controls playsinline preload="metadata">
+          <source src="./static/videos/ff.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="overview" class="section hero is-light is-small content-section content-section--overview">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
 
-        <h2 class="title is-3">Overview</h2>
+        <div class="section-heading">
+          <span class="section-kicker">02 / OVERVIEW</span>
+          <h2 class="title is-3">New fabric, same garment.</h2>
+        </div>
 
         <div class="content has-text-justified">
           <p>
@@ -168,10 +202,12 @@
             reproducing fabric texture, pattern density, and woven structure.
           </p>
 
+          <div class="image-frame image-frame--teaser">
           <img id="teaser"
                src="./static/images/teaser.jpg"
                alt="Teaser image"
                style="height:100%;">
+        </div>
         </div>
 
       </div>
@@ -180,26 +216,29 @@
 </section>
 
 
-<section class="section hero is-small">
+<section id="abstract" class="section hero is-small content-section content-section--abstract">
   <div class="container is-max-desktop">
 
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
 
-        <h2 class="title is-3">Abstract</h2>
+        <div class="section-heading">
+          <span class="section-kicker">03 / ABSTRACT</span>
+          <h2 class="title is-3">Making fabric try-on controllable.</h2>
+        </div>
 
         <div class="content has-text-justified">
           <p>
             Trying different fabrics on existing garments is a widely applicable problem in digital fashion and computer
             graphics. A comprehensive transformation involves both material reflectance and geometric deformation from
             fabric drape. In this work, we focus on the visual aspects of this challenge and simplify fabric try-on to a
-            re-texturing task that replaces garment materials while preserving the original geometry and illumination.
+            re-texturing task that replaces the garment's fabric appearance while preserving the original geometry and illumination.
           </p>
 
           <p>
             Prior approaches perform garment re-texturing via 3D or UV-space reconstruction and rendering, making them
             sensitive to reconstruction accuracy and rendering fidelity. Recent diffusion-based material transfer methods
-            either lack fine-grained geometric and material control or suffer from domain gaps due to training on
+            either lack fine-grained control over geometry and fabric appearance or suffer from domain gaps due to training on
             synthetic rendered data.
           </p>
 
@@ -225,34 +264,37 @@
 </section>
 
 
-<section class="section hero is-light is-small is-centered" style="align-content: center;">
+<section id="method" class="section hero is-light is-small is-centered content-section content-section--method">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
 
-        <h2 class="title is-3">Method</h2>
+        <div class="section-heading">
+          <span class="section-kicker">04 / METHOD</span>
+          <h2 class="title is-3">From fabric removal to fabric application.</h2>
+        </div>
 
         <div class="content has-text-justified is-centered">
           <p>
-            We propose <b>FabricTryOn</b>, a two-stage garment re-texturing framework that reformulates fabric transfer
-            as material normalization followed by controlled fabric application.
+            We propose <b>FabricTryOn</b>, a two-stage garment re-texturing framework that changes a garment's fabric
+            through fabric removal followed by controlled fabric application.
           </p>
         </div>
 
-        <img loading="lazy" src="static/images/method.jpg" alt="Method overview">
+        <div class="image-frame"><img loading="lazy" src="static/images/method.jpg" alt="Method overview"></div>
 
         <div class="content has-text-justified is-centered">
           <br />
           <p>
             <b>1. Two-stage re-texturing framework:</b>
             We decompose garment re-texturing into fabric removal and fabric application. The first stage removes the
-            original garment material to produce a material-normalized intermediate image, while the second stage applies
+            original fabric appearance to produce a material-normalized intermediate image, while the second stage applies
             the target fabric swatch to synthesize the final re-textured garment. Both stages are independently trained
             on the same image editing backbone.
           </p>
         </div>
 
-        <img loading="lazy" src="static/images/method_data.jpg" class="mt-5" alt="Data curation">
+        <div class="image-frame method-image"><img loading="lazy" src="static/images/method_data.jpg" class="mt-5" alt="Data curation"></div>
 
         <div class="content has-text-justified is-centered">
           <br />
@@ -264,7 +306,7 @@
           </p>
         </div>
 
-        <img loading="lazy" src="static/images/method_tiled.jpg" class="mt-5" alt="Tile augmentation">
+        <div class="image-frame method-image"><img loading="lazy" src="static/images/method_tiled.jpg" class="mt-5" alt="Tile augmentation"></div>
 
         <div class="content has-text-justified is-centered">
           <br />
@@ -282,22 +324,46 @@
 </section>
 
 
-<footer class="footer">
+<section id="resources" class="section hero is-small content-section resource-section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <div class="section-heading">
+          <span class="section-kicker">05 / RESOURCES</span>
+          <h2 class="title is-3">Synthetic test dataset.</h2>
+          <p>Download the synthetic test dataset used in the paper from Google Drive.</p>
+        </div>
+        <a class="resource-card" href="https://drive.google.com/drive/folders/1i3nHzxO179Mz0_ZMlKEZt6dU8iNh46Lm" target="_blank" rel="noopener">
+          <span class="resource-card__icon"><i class="fab fa-google-drive" aria-hidden="true"></i></span>
+          <span class="resource-card__body">
+            <strong>Synthetic test dataset</strong>
+            <small>Google Drive <span aria-hidden="true">↗</span></small>
+          </span>
+          <span class="resource-card__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer site-footer">
   <div class="container">
+    <div class="footer-brand">FabricTryOn<span>.</span></div>
     <div class="content has-text-centered"></div>
 
     <div class="columns is-centered">
       <div class="column is-8">
         <div class="content">
 
-          <p>
+          <p class="footer-meta">
             This website is licensed under a
             <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">
               Creative Commons Attribution-ShareAlike 4.0 International License
             </a>.
           </p>
 
-          <p>
+          <p class="footer-meta">
             Website source code based on the
             <a href="https://nerfies.github.io/">Nerfies</a> project page.
             If you want to reuse their
